@@ -1,22 +1,56 @@
 {
-  "Affinity Scripts - KingJeffrey - @jeffthor10", 
-  "last_updated": "05-08-2026",
+  "repository": "jeffthor10/affinity-scripts",
+  "last_updated": "2026-12-18",
   "scripts": [
     {
+      "id": "export-dds",
       "name": "Export DDS",
       "description": "Exports the current Affinity document as a DDS file with BC3/DXT5 compression and auto-generated mipmaps.",
-      "version": "1.0.0",
+      "version": "1.2.0",
       "author": "jeffthor10",
       "category": "Export",
-      "download_url": "https://raw.githubusercontent.com/jeffthor10/affinity-scripts/main/scripts/export-dds-bc3-dxt5.js"
+      "image": "https://raw.githubusercontent.com/jeffthor10/affinity-scripts/main/previews/export-dds-preview.jpg",
+      "download_url": "https://raw.githubusercontent.com/jeffthor10/affinity-scripts/main/scripts/export-dds-120.js"
     }
     {
+      "id": "export-dds-ts4",
       "name": "Export DDS (TS4 Normal Map)",
       "description": "Exports the current Affinity document as a DDS normal map file using BC3/DXT5 compression, auto-generated mipmaps, and channel conversions (R->A, G->B, G->R) for use with TS4 CC objects.",
-      "version": "1.0.0",
+      "version": "1.2.0",
       "author": "jeffthor10",
       "category": "Export",
-      "download_url": "https://raw.githubusercontent.com/jeffthor10/affinity-scripts/main/scripts/export-ts4-normal-map-dds.js"
+      "image": "https://raw.githubusercontent.com/jeffthor10/affinity-scripts/main/previews/export-dds-ts4-preview.jpg",
+      "download_url": "https://raw.githubusercontent.com/jeffthor10/affinity-scripts/main/scripts/export-dds-ts4-120.js"
+    }
+    {
+      "id": "normal-map-maker",
+      "name": "Normal Map Maker",
+      "description": "Generate a normal map from a selected raster image inside Affinity. You can make fine adjustments with a live preview and the normal map will save as new layer inside the document.",
+      "version": "1.1.0",
+      "author": "jeffthor10",
+      "category": "Generator",
+      "image": "https://raw.githubusercontent.com/jeffthor10/affinity-scripts/main/previews/normal-map-maker-preview.jpg",
+      "download_url": "https://raw.githubusercontent.com/jeffthor10/affinity-scripts/main/scripts/normal-map-maker-110.js"
+    }
+    {
+      "id": "boolean-add-fixer",
+      "name": "Boolean-Add Fixer",
+      "description": "Removes residual artifacts from objects after using Boolean operators. It will remove added/overlapping artifacts and also fill-in any holes made in the object. In cases with heavy artifacting, you may need to manually edit or re-apply the Boolean-Add operator for an optimal result.",
+      "version": "1.0.0",
+      "author": "jeffthor10",
+      "category": "Utility",
+      "image": "https://raw.githubusercontent.com/jeffthor10/affinity-scripts/main/previews/boolean-add-fixer-preview.jpg",
+      "download_url": "https://raw.githubusercontent.com/jeffthor10/affinity-scripts/main/scripts/boolean-add-fixer-100.js"
+    }
+    {
+      "id": "un-round-it",
+      "name": "Un-Rount It",
+      "description": "Returns rounded corners back to their original sharp corner shape. Works on corners that were rounded with the Corner Tool, it also works on shapes converted to curves and even compound shapes too! Select the shape and it will Un-Round every non-sharp corner, or select individual corners or adjacent nodes to Un-Round specific corners. It also removes redundant nodes and handles left behind, but doesn't alter the shape in any other way.",
+      "version": "1.0.0",
+      "author": "jeffthor10",
+      "category": "Utility",
+      "image": "https://raw.githubusercontent.com/jeffthor10/affinity-scripts/main/previews/un-round-it-preview.jpg",
+      "download_url": "https://raw.githubusercontent.com/jeffthor10/affinity-scripts/main/scripts/un-round-it-100.js"
     }
   ]
 }
